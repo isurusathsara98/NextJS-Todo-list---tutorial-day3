@@ -1,4 +1,6 @@
-My TodoList app with useState hooks and localStorage management with a small effort for UI
+It is day 3 of the challenge series against ChatGPT, where I develop the same app without any suggestions made through AI, and following online guides, just like old times!. I have included both my final output and the ChatGPT version output, and both codes in this repository
+
+My TodoList app with useState hooks and localStorage management, with a small effort for UI
 <img width="1051" height="529" alt="image" src="https://github.com/user-attachments/assets/6eaf002e-1ac4-4fde-9af0-de0fd243f273" />
 <img width="858" height="533" alt="image" src="https://github.com/user-attachments/assets/78bb1dd0-7c5b-4d08-ae94-50d904b57d60" />
 
