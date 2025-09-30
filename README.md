@@ -1,3 +1,49 @@
+My TodoList app with useState hooks and localStorage management with a small effort for UI
+<img width="1051" height="529" alt="image" src="https://github.com/user-attachments/assets/6eaf002e-1ac4-4fde-9af0-de0fd243f273" />
+<img width="858" height="533" alt="image" src="https://github.com/user-attachments/assets/78bb1dd0-7c5b-4d08-ae94-50d904b57d60" />
+
+GPT Version of the TodoList
+<img width="515" height="372" alt="image" src="https://github.com/user-attachments/assets/c1d9a508-5e17-4964-83b4-490b1c027aab" />
+
+# Day 3: To-Do List App 📝
+
+Day 3 of my **14-day React/Next.js practice challenge** with ChatGPT 5.0.  
+This project is a simple yet functional **To-Do List App** where users can manage their daily tasks.
+
+---
+
+## 🚀 Features
+- Add new tasks  
+- Mark tasks as completed (with strike-through style)  
+- Delete tasks  
+- Empty state with illustration  
+- Clean gradient UI  
+
+---
+
+## 🛠️ What I Practiced
+- Using `useState` with arrays  
+- Mapping lists dynamically  
+- Conditional rendering (empty state vs. tasks)  
+- Applying Tailwind classes based on task state  
+
+---
+
+## ⚡ Quick Start
+
+```bash
+# Clone repo
+git clone https://github.com/YOUR-USERNAME/todo-app.git
+cd todo-app
+
+# Install dependencies
+pnpm install
+
+# Run dev server
+pnpm dev
+
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
